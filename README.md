@@ -1,16 +1,46 @@
-## Hi there 👋
+# 👋 Hi, I'm Juan Gabriel Amprimo
 
-<!--
-**JuanAmprimo/JuanAmprimo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Web Developer | HTML, CSS, JavaScript, React, Node.js, SQL  
+🔌 Electronics & IoT enthusiast | PCB Design & Hardware Integration  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+I am a web developer passionate about building modern applications using **React** and **Node.js**, with strong skills in frontend and backend technologies.  
+Beyond software, I also specialize in **electronics**, **PCB design**, and **IoT integration**, combining hardware and software in innovative projects.
+
+---
+
+## 🛠️ Skills
+- Frontend: HTML, CSS, JavaScript, React, Vite  
+- Backend: Node.js, Express, SQL  
+- Tools: Git, GitHub, ESLint, Bootstrap  
+- Electronics: PCB design, soldering, circuit repair, hardware integration  
+- Other interests: IoT, automation, game mods, AI-generated music  
+
+---
+
+## 📂 Featured Projects
+- [Caritas WebApp](https://github.com/JuanAmprimo/caritas) – React + Vite app with login, list management, calculator, and document management  
+
+## 🤝 Contributions
+- [Página de Tareas](https://github.com/Frantala/Trabajo-Programaci-n) – Collaborative project for task management with React components and backend integration  
+- [E-commerce Gorras](https://github.com/Frantala/Proyecto-Integrador-Prog3) – Online store project with product catalog, shopping cart, and SQL database support  
+
+
+---
+
+## 📊 GitHub Stats
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=JuanAmprimo&show_icons=true&theme=radical)
+
+![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=juanamprimo&theme=react-dark)
+
+![Visitors](https://visitor-badge.laobi.icu/badge?page_id=juanamprimo)
+
+---
+
+## 🌐 Connect with me
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/juan-gabriel-amprimo-729089290/)  
+[![Portfolio](https://img.shields.io/badge/Portfolio-green?logo=firefox&logoColor=white)](https://github.com/JuanAmprimo)  
+[![Email](https://img.shields.io/badge/Email-red?logo=gmail&logoColor=white)](mailto:amprimojuangabriel@gmail.com)  
+
