@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Juan Gabriel Amprimo
 
-💻 Web Developer | HTML, CSS, JavaScript, React, Node.js, SQL  
+💻 Web Developer | HTML, CSS, JavaScript, React, Node.js, MYSQL/SQL, MongoDB 
 🔌 Electronics & IoT enthusiast | PCB Design & Hardware Integration  
 
 ---
@@ -13,7 +13,7 @@ Beyond software, I also specialize in **electronics**, **PCB design**, and **IoT
 
 ## 🛠️ Skills
 - Frontend: HTML, CSS, JavaScript, React, Vite  
-- Backend: Node.js, Express, SQL  
+- Backend: Node.js, Express, MYSQL, SQL, Mongodb
 - Tools: Git, GitHub, ESLint, Bootstrap  
 - Electronics: PCB design, soldering, circuit repair, hardware integration  
 - Other interests: IoT, automation, game mods, AI-generated music  
