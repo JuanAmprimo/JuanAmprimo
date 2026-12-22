@@ -14,7 +14,7 @@ Beyond software, I also specialize in **electronics**, **PCB design**, and **IoT
 ## 🛠️ Skills
 - Frontend: HTML, CSS, JavaScript, React, Vite  
 - Backend: Node.js, Express, MYSQL, SQL, Mongodb
-- Tools: Git, GitHub, ESLint, Bootstrap  
+- Tools: Git, GitHub, ESLint, Bootstrap, Azure 
 - Electronics: PCB design, soldering, circuit repair, hardware integration  
 - Other interests: IoT, automation, game mods, AI-generated music  
 
